@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  background-color: #F9F8F6;
+  color: #1A1A1A;
+  font-family: 'Kanit', sans-serif;
+  scroll-behavior: smooth;
+}
+
+.editorial-title {
+  color: #E62429;
+  font-weight: 900;
+  text-transform: uppercase;
+  line-height: 0.92;
+  letter-spacing: -0.03em;
+  transform: scale(var(--heading-scale, 1));
+  transform-origin: left center;
+}
